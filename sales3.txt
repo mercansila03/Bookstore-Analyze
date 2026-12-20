@@ -1,0 +1,9 @@
+Dune,2,320
+Sapiens,3,280
+Dune,1,320
+Simyaci,5,120
+Kurk Mantolu Madonna,4,90
+Sapiens,2,280
+Simyaci,3,120
+Nutuk,1,500
+Kurk Mantolu Madonna,6,90

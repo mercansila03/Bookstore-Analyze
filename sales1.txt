@@ -1,0 +1,6 @@
+Python,3,200
+Algorithms,2,300
+Networks,4,250
+Python,2,200
+Algorithms,1,300
+Networks,2,250

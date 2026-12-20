@@ -1,0 +1,5 @@
+Dune,3,960
+Kurk Mantolu Madonna,10,900
+Nutuk,1,500
+Sapiens,5,1400
+Simyaci,8,960

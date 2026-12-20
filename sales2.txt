@@ -1,0 +1,4 @@
+Python,4,200
+Clean Code,2,450
+Python,6,150
+Clean Code,3,400

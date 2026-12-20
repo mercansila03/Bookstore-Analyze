@@ -1,0 +1,2 @@
+Clean Code,5,2100
+Python,10,1700

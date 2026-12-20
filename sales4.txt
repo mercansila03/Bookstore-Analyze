@@ -1,0 +1,5 @@
+Veba,2,300
+Aylak Adam,3,150
+Veba,1,300
+Saatleri Ayarlama Enstitusu,2,250
+Aylak Adam,3,150
